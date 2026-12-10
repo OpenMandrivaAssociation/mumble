@@ -8,7 +8,7 @@
 Summary:	Low-latency, high-quality voice communication for gamers
 Name:		mumble
 Version:	1.6.1001
-Release:	2
+Release:	3
 License:	BSD
 Group:		Communications/Telephony
 Url:		https://www.mumble.info
